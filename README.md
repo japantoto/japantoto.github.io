@@ -1,0 +1,1 @@
+# japantoto.github.io
